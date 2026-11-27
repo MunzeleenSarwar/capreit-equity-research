@@ -1,0 +1,7 @@
+ticker,Close to close,Parkinson,Garman Klass,Rogers Satchell,Yang Zhang,blend,mean_range_pct,deceptive_share_pct,mean_upper_wick,recommendation,days
+CAR.UN,19.55,19.38,19.52,19.59,20.78,20.69,1.86,0.99,0.3,Garman Klass (quiet bars; best use of the full candle with no jump problem shown),504
+REI.UN,16.3,16.5,16.83,17.1,18.36,17.93,1.57,1.98,0.3,Garman Klass (quiet bars; best use of the full candle with no jump problem shown),504
+GRT.UN,21.08,21.49,21.81,22.31,25.61,24.22,2.04,1.98,0.28,Garman Klass (quiet bars; best use of the full candle with no jump problem shown),504
+AP.UN,42.32,29.8,29.86,30.05,41.89,36.62,2.59,1.59,0.29,Garman Klass (quiet bars; best use of the full candle with no jump problem shown),504
+CHP.UN,15.47,17.27,17.98,18.48,19.49,19.0,1.66,2.38,0.31,Garman Klass (quiet bars; best use of the full candle with no jump problem shown),504
+SRU.UN,13.1,13.82,14.19,14.54,16.23,15.44,1.32,1.59,0.29,Garman Klass (quiet bars; best use of the full candle with no jump problem shown),504

@@ -1,0 +1,62 @@
+{
+  "CAR.UN": {
+    "ticker_yf": "CAR-UN.TO",
+    "last_close": 31.010000228881836,
+    "last_date": "2026-10-30",
+    "sharesOutstanding": 152424871,
+    "marketCap_info": 4726694912,
+    "trailingPE": null,
+    "dividendYield_info": 4.97,
+    "totalAssets_latest_bs": null
+  },
+  "REI.UN": {
+    "ticker_yf": "REI-UN.TO",
+    "last_close": 21.15999984741211,
+    "last_date": "2026-10-30",
+    "sharesOutstanding": 290616179,
+    "marketCap_info": 6170587648,
+    "trailingPE": 24.60465,
+    "dividendYield_info": 5.46,
+    "totalAssets_latest_bs": null
+  },
+  "GRT.UN": {
+    "ticker_yf": "GRT-UN.TO",
+    "last_close": 83.69999694824219,
+    "last_date": "2026-10-30",
+    "sharesOutstanding": 62083989,
+    "marketCap_info": 5196429824,
+    "trailingPE": 14.043624,
+    "dividendYield_info": 4.2,
+    "totalAssets_latest_bs": null
+  },
+  "AP.UN": {
+    "ticker_yf": "AP-UN.TO",
+    "last_close": 4.03000020980835,
+    "last_date": "2026-10-30",
+    "sharesOutstanding": 183955983,
+    "marketCap_info": 836524352,
+    "trailingPE": null,
+    "dividendYield_info": 16.67,
+    "totalAssets_latest_bs": null
+  },
+  "CHP.UN": {
+    "ticker_yf": "CHP-UN.TO",
+    "last_close": 14.739999771118164,
+    "last_date": "2026-10-30",
+    "sharesOutstanding": 328024272,
+    "marketCap_info": 10668971008,
+    "trailingPE": null,
+    "dividendYield_info": 5.28,
+    "totalAssets_latest_bs": null
+  },
+  "SRU.UN": {
+    "ticker_yf": "SRU-UN.TO",
+    "last_close": 27.0,
+    "last_date": "2026-10-30",
+    "sharesOutstanding": 144708787,
+    "marketCap_info": 5300471296,
+    "trailingPE": 29.347826,
+    "dividendYield_info": 6.8,
+    "totalAssets_latest_bs": null
+  }
+}
